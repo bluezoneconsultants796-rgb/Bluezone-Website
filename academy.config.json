@@ -3,13 +3,13 @@
   "academyName": "BlueZone Academy",
   "parentName": "BlueZone Consultants",
   "domain": "https://bluezoneconsultants.com",
-  "phone": "",
-  "whatsapp": "",
+  "phone": "+92 317 2233786",
+  "whatsapp": "923182233786",
   "email": "",
   "studentsCount": "300+",
   "offices": [
-    { "city": "Abbottabad", "address": "", "hours": "", "phone": "", "email": "" },
-    { "city": "Mansehra", "address": "", "hours": "", "phone": "", "email": "" }
+    { "city": "Abbottabad", "address": "Near Old Police Chowki, Supply, Abbottabad", "hours": "", "phone": "", "email": "" },
+    { "city": "Mansehra", "address": "Office 101 & 102, Khyber Plaza, Above NADRA Office, Lari Adda, Mansehra", "hours": "", "phone": "+92 317 2233786", "email": "" }
   ],
   "otherOffices": [
     { "city": "Australia", "phone": "", "email": "", "hours": "" },
